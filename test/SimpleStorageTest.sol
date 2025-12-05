@@ -4,10 +4,7 @@ pragma solidity ^0.8.20;
 import "forge-std/Test.sol";
 import "../src/SimpleStorage.sol";
 
-/**
- * @title SimpleStorageTest
- * @dev Foundry test suite for the SimpleStorage contract
- */
+
 contract SimpleStorageTest is Test {
     SimpleStorage public simpleStorage;
     
